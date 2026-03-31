@@ -1,0 +1,14 @@
+.btn-primary {
+  display: inline-block;
+  background-color: #7b1e3a;
+  color: white;
+  padding: 14px 24px;
+  border-radius: 4px;
+  font-family: 'Roboto', sans-serif;
+  transition: 0.3s ease;
+  margin-top: 20px;
+}
+
+.btn-primary:hover {
+  background-color: #5a1329;
+}
